@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff9800;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            max-height: 150px;
+            object-fit: contain;
+        }
+        footer {
+            background: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: #ff9800;
+            color: #fff;
+            padding: 10px 20px;
+            margin-top: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background: #e68a00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TechNova Store</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="container">
+        <h2>Welcome to TechNova!</h2>
+        <p>Your one-stop shop for cutting-edge technology, gadgets, and accessories. Explore the latest devices and bring your tech dreams to life.</p>
+    </section>
+
+    <section id="products" class="container">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Smartphone">
+                <h3>Smartphone X100</h3>
+                <p>Powerful performance and sleek design in one device.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Laptop">
+                <h3>Ultra Laptop Pro</h3>
+                <p>Work, play, and create with unmatched speed and style.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/200x150" alt="Headphones">
+                <h3>Noise-Cancel Headphones</h3>
+                <p>Immerse yourself in crystal-clear sound, anytime, anywhere.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Us</h2>
+        <p>At TechNova, we are passionate about technology. Our mission is to bring high-quality, innovative gadgets to tech enthusiasts everywhere. We focus on products that enhance your life, work, and entertainment experience.</p>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <p>Have questions? Reach out to us via email or phone, and our tech experts will assist you!</p>
+        <p>Email: support@technova.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TechNova Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>
